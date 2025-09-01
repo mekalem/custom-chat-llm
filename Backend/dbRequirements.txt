@@ -1,0 +1,31 @@
+
+# Database requirements
+# Add these to your requirements.txt or install with: pip install -r requirements_db.txt
+
+# Core SQLAlchemy and PostgreSQL
+sqlalchemy>=1.4.23
+psycopg2-binary>=2.9.1
+alembic>=1.7.3  # For database migrations
+
+# Async support (optional)
+asyncpg>=0.24.0  # For async PostgreSQL support
+sqlalchemy[asyncio]>=1.4.23
+
+# FastAPI dependencies
+fastapi>=0.68.0
+uvicorn>=0.15.0
+pydantic>=1.8.2
+
+# Environment and configuration
+python-dotenv>=0.19.0
+python-multipart>=0.0.5  # For file uploads
+
+# Authentication
+python-jose[cryptography]>=3.3.0  # For JWT
+passlib[bcrypt]>=1.7.4  # For password hashing
+
+# Other utilities
+python-dateutil>=2.8.2
+
+
+pip install sqlalchemy psycopg2-binary python-dotenv fastapi uvicorn pydantic
